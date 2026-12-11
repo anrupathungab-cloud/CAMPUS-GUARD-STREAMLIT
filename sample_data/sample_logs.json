@@ -1,0 +1,615 @@
+{
+  "_metadata": {
+    "dataset_name": "CAMPUS_GUARD_SIMULATED_CLOUDTRAIL_JSON",
+    "simulated": true,
+    "notice": "Simulated and sanitized CloudTrail-style security logs created strictly for academic demonstration. Does not represent live AWS account telemetry."
+  },
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0001",
+      "eventTime": "2026-12-10T09:05:12Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.14.25",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMLAB001",
+        "arn": "arn:aws:iam::000000000000:user/lab_instructor",
+        "accountId": "000000000000",
+        "userName": "lab_instructor"
+      },
+      "requestParameters": null,
+      "responseElements": {"ConsoleLogin": "Success"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0002",
+      "eventTime": "2026-12-10T09:12:30Z",
+      "eventName": "DescribeInstances",
+      "eventSource": "ec2.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.14.25",
+      "userAgent": "aws-sdk-python/1.34.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMLAB001",
+        "arn": "arn:aws:iam::000000000000:user/lab_instructor",
+        "accountId": "000000000000",
+        "userName": "lab_instructor"
+      },
+      "requestParameters": {"maxResults": 20},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0003",
+      "eventTime": "2026-12-10T09:20:05Z",
+      "eventName": "GetObject",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.14.25",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMLAB001",
+        "arn": "arn:aws:iam::000000000000:user/lab_instructor",
+        "accountId": "000000000000",
+        "userName": "lab_instructor"
+      },
+      "requestParameters": {"bucketName": "campus-course-materials", "key": "week04/lab-guide.pdf"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0004",
+      "eventTime": "2026-12-10T10:15:44Z",
+      "eventName": "PutObject",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.30.10",
+      "userAgent": "GitHub-Actions-Deployer/1.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMCI002",
+        "arn": "arn:aws:iam::000000000000:user/ci_deployer",
+        "accountId": "000000000000",
+        "userName": "ci_deployer"
+      },
+      "requestParameters": {"bucketName": "campus-ci-artifacts", "key": "builds/portal-v1.2.zip"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0005",
+      "eventTime": "2026-12-10T11:30:10Z",
+      "eventName": "GetObject",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.18.42",
+      "userAgent": "aws-sdk-python/1.34.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMRES003",
+        "arn": "arn:aws:iam::000000000000:user/research_student",
+        "accountId": "000000000000",
+        "userName": "research_student"
+      },
+      "requestParameters": {"bucketName": "campus-ml-public-datasets", "key": "cifar-subset.csv"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0006",
+      "eventTime": "2026-12-10T14:02:11Z",
+      "eventName": "GetObject",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.99",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMINT004",
+        "arn": "arn:aws:iam::000000000000:user/intern_ops",
+        "accountId": "000000000000",
+        "userName": "intern_ops"
+      },
+      "errorCode": "AccessDenied",
+      "errorMessage": "User: arn:aws:iam::000000000000:user/intern_ops is not authorized to perform: s3:GetObject on campus-finance-archive",
+      "requestParameters": {"bucketName": "campus-finance-archive", "key": "budget-2026.xlsx"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0007",
+      "eventTime": "2026-12-10T14:03:05Z",
+      "eventName": "ListSecrets",
+      "eventSource": "secretsmanager.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.99",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMINT004",
+        "arn": "arn:aws:iam::000000000000:user/intern_ops",
+        "accountId": "000000000000",
+        "userName": "intern_ops"
+      },
+      "errorCode": "AccessDenied",
+      "errorMessage": "Access denied to secretsmanager:ListSecrets",
+      "requestParameters": {"maxResults": 50},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0008",
+      "eventTime": "2026-12-10T14:04:19Z",
+      "eventName": "PutBucketPolicy",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.99",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMINT004",
+        "arn": "arn:aws:iam::000000000000:user/intern_ops",
+        "accountId": "000000000000",
+        "userName": "intern_ops"
+      },
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform s3:PutBucketPolicy",
+      "requestParameters": {"bucketName": "campus-course-materials"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0009",
+      "eventTime": "2026-12-10T14:05:40Z",
+      "eventName": "DescribeDBInstances",
+      "eventSource": "rds.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.99",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMINT004",
+        "arn": "arn:aws:iam::000000000000:user/intern_ops",
+        "accountId": "000000000000",
+        "userName": "intern_ops"
+      },
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform rds:DescribeDBInstances",
+      "requestParameters": {},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0010",
+      "eventTime": "2026-12-10T16:10:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.14.90",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X) Safari/17.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": null,
+      "responseElements": {"ConsoleLogin": "Success"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0011",
+      "eventTime": "2026-12-10T23:45:18Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.77",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) Firefox/132.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMFAC006",
+        "arn": "arn:aws:iam::000000000000:user/faculty_admin",
+        "accountId": "000000000000",
+        "userName": "faculty_admin"
+      },
+      "requestParameters": null,
+      "responseElements": {"ConsoleLogin": "Success"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0012",
+      "eventTime": "2026-12-11T02:10:04Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0) Chrome/131.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication: invalid password",
+      "requestParameters": null,
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0013",
+      "eventTime": "2026-12-11T02:11:22Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0) Chrome/131.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication: invalid password",
+      "requestParameters": null,
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0014",
+      "eventTime": "2026-12-11T02:12:41Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0) Chrome/131.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication: invalid MFA token",
+      "requestParameters": null,
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0015",
+      "eventTime": "2026-12-11T02:14:03Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.45",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0) Chrome/131.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "FailedAuthentication",
+      "errorMessage": "Failed authentication: invalid MFA token",
+      "requestParameters": null,
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0016",
+      "eventTime": "2026-12-11T02:18:15Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": null,
+      "responseElements": {"ConsoleLogin": "Success"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0017",
+      "eventTime": "2026-12-11T02:19:10Z",
+      "eventName": "GetCallerIdentity",
+      "eventSource": "sts.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0018",
+      "eventTime": "2026-12-11T02:19:42Z",
+      "eventName": "ListUsers",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {"maxItems": 100},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0019",
+      "eventTime": "2026-12-11T02:20:09Z",
+      "eventName": "ListRoles",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {"maxItems": 100},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0020",
+      "eventTime": "2026-12-11T02:20:33Z",
+      "eventName": "ListBuckets",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0021",
+      "eventTime": "2026-12-11T02:21:05Z",
+      "eventName": "DescribeSecurityGroups",
+      "eventSource": "ec2.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0022",
+      "eventTime": "2026-12-11T02:22:18Z",
+      "eventName": "RunInstances",
+      "eventSource": "ec2.amazonaws.com",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "Client.UnauthorizedOperation",
+      "errorMessage": "You are not authorized to perform this operation (ec2:RunInstances).",
+      "requestParameters": {"instanceType": "p3.2xlarge", "minCount": 4, "maxCount": 4},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0023",
+      "eventTime": "2026-12-11T02:23:02Z",
+      "eventName": "Decrypt",
+      "eventSource": "kms.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "python-requests/2.31.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "errorCode": "UnauthorizedAccess",
+      "errorMessage": "Principal is not authorized to call kms:Decrypt on key campus-master-key",
+      "requestParameters": {"keyId": "alias/campus-master-key"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0024",
+      "eventTime": "2026-12-11T02:25:14Z",
+      "eventName": "CreateAccessKey",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "Root",
+        "principalId": "000000000000",
+        "arn": "arn:aws:iam::000000000000:root",
+        "accountId": "000000000000",
+        "userName": "root_campus_admin"
+      },
+      "requestParameters": {"userName": "student_dev"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0025",
+      "eventTime": "2026-12-11T02:26:30Z",
+      "eventName": "AttachUserPolicy",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "Root",
+        "principalId": "000000000000",
+        "arn": "arn:aws:iam::000000000000:root",
+        "accountId": "000000000000",
+        "userName": "root_campus_admin"
+      },
+      "requestParameters": {
+        "userName": "student_dev",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      },
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0026",
+      "eventTime": "2026-12-11T02:27:45Z",
+      "eventName": "StopLogging",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMADM007",
+        "arn": "arn:aws:iam::000000000000:user/iam_admin",
+        "accountId": "000000000000",
+        "userName": "iam_admin"
+      },
+      "requestParameters": {"name": "campus-main-audit-trail"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0027",
+      "eventTime": "2026-12-11T02:29:12Z",
+      "eventName": "PutBucketPolicy",
+      "eventSource": "s3.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {
+        "bucketName": "campus-student-records-backup",
+        "bucketPolicy": {"Statement": [{"Effect": "Allow", "Principal": "*", "Action": "s3:GetObject"}]}
+      },
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0028",
+      "eventTime": "2026-12-11T02:30:40Z",
+      "eventName": "GetSecretValue",
+      "eventSource": "secretsmanager.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "boto3/1.34.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {"secretId": "campus/prod/db-credentials"},
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0029",
+      "eventTime": "2026-12-11T02:32:05Z",
+      "eventName": "AuthorizeSecurityGroupIngress",
+      "eventSource": "ec2.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "aws-cli/2.15.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMDEV005",
+        "arn": "arn:aws:iam::000000000000:user/student_dev",
+        "accountId": "000000000000",
+        "userName": "student_dev"
+      },
+      "requestParameters": {
+        "groupId": "sg-0campusdb999",
+        "ipProtocol": "tcp",
+        "fromPort": 22,
+        "toPort": 22,
+        "cidrIp": "0.0.0.0/0"
+      },
+      "simulated": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventID": "sim-ct-0030",
+      "eventTime": "2026-12-11T08:45:00Z",
+      "eventName": "DescribeInstances",
+      "eventSource": "ec2.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.20.14.25",
+      "userAgent": "aws-sdk-python/1.34.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDASIMLAB001",
+        "arn": "arn:aws:iam::000000000000:user/lab_instructor",
+        "accountId": "000000000000",
+        "userName": "lab_instructor"
+      },
+      "requestParameters": {"maxResults": 10},
+      "simulated": true
+    }
+  ]
+}

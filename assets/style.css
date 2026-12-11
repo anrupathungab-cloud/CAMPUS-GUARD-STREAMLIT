@@ -1,0 +1,91 @@
+/* CAMPUS GUARD – Dark Cybersecurity Dashboard Styles */
+
+:root {
+    --cg-bg-deep: #0b1120;
+    --cg-bg-card: #111827;
+    --cg-border: rgba(56, 189, 248, 0.22);
+    --cg-cyan: #06b6d4;
+    --cg-blue: #3b82f6;
+    --cg-text: #e2e8f0;
+    --cg-muted: #94a3b8;
+}
+
+.stApp {
+    background: radial-gradient(circle at 15% 10%, #0f172a 0%, #0b1120 55%, #070b14 100%);
+    color: var(--cg-text);
+}
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f172a 0%, #090e1a 100%);
+    border-right: 1px solid var(--cg-border);
+}
+
+/* Metric Cards */
+div[data-testid="stMetric"] {
+    background: linear-gradient(145deg, rgba(17, 24, 39, 0.95), rgba(15, 23, 42, 0.85));
+    border: 1px solid var(--cg-border);
+    border-left: 3px solid var(--cg-cyan);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    box-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
+}
+
+div[data-testid="stMetric"] label {
+    color: var(--cg-muted) !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #f8fafc !important;
+    font-weight: 700 !important;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #f1f5f9;
+    letter-spacing: -0.01em;
+}
+
+/* Banner & Cards */
+.cg-hero-banner {
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(15, 23, 42, 0.9));
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 12px;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.cg-hero-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #38bdf8;
+    margin: 0;
+}
+
+.cg-hero-subtitle {
+    color: #cbd5e1;
+    font-size: 0.92rem;
+    margin-top: 0.25rem;
+}
+
+.cg-info-card {
+    background: rgba(17, 24, 39, 0.85);
+    border: 1px solid var(--cg-border);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Tables & Expanders */
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--cg-border);
+    border-radius: 8px;
+}
+
+details[data-testid="stExpander"] {
+    background-color: rgba(15, 23, 42, 0.75);
+    border: 1px solid var(--cg-border);
+    border-radius: 8px;
+}
